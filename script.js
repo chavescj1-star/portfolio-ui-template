@@ -1,0 +1,1 @@
+// Static project intentionally focused on clean responsive UI layout.
